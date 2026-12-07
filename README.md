@@ -1,8 +1,12 @@
+<div align="center">
+
 # Transformer from Scratch
 
 **A PyTorch study of the encoder–decoder Transformer for English-to-Italian translation.**
 
 [Architecture](#architecture) · [Component check](#try-the-embedding-and-mask) · [Source map](#source-map) · [Project status](#project-status)
+
+</div>
 
 > **Problem.** How does an encoder–decoder Transformer turn an English sentence into Italian, and where does the decoder get its context at each step?
 >
